@@ -114,7 +114,7 @@ local function sPerkFor()
 		end
 	end
 	check(wrong == 0, "script scan: no skilled weapon touched, no improvised left", wrong)
-	check(unlocked == 12, "unlocked count (10 stab + 2 swing in 42.22.2)", unlocked)
+	check(unlocked == 14, "unlocked count (10 stab + 4 swing in 42.23.0: GridlePan and Morningstar_Scrap_Short lost their categories)", unlocked)
 end
 
 local function sAmounts(target)

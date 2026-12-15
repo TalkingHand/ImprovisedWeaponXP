@@ -1,6 +1,6 @@
 version=1
 id=3841038652
-title=[42.22.2] Improvised Weapon XP
+title=[42.23.0] Improvised Weapon XP
 description=In Build 42, melee weapons whose only category is [b]Improvised[/b] (pens, pencils, the Geometry Compass, stones and flint nodules) give Strength and Fitness XP, but no weapon skill XP at all. This mod lets them train a weapon skill.
 description=
 description=[b]Only XP changes. Damage, critical hits and hit chance stay as in vanilla.[/b]

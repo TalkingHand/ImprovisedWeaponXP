@@ -1,5 +1,5 @@
 # ImprovisedWeaponXP: vanilla dependencies (format: _guide/README.md "바닐라 의존 목록")
-# checked: 42.22.2
+# checked: 42.23.0 (single player pzt run 131330, combined client _alltest, 2026-12-15: 1 FAIL = the test's own expectation: vanilla 42.23.0 removed the Categories of GridlePan and Morningstar_Scrap_Short, so the mod now covers 14 weapons instead of 12 by design; test fixed, mod code unchanged; static: vanilla diff 42.22.2→42.23.0, Java patch bytecode, precheck). Before: 42.22.2
 #
 # kind	target	note
 
@@ -17,4 +17,5 @@ assume	thrown bombs, traps, firecrackers are non-ranged HandWeapons with no SubC
 
 assume	vanilla gives weapon skill XP only for the six categories above	server/XpSystem/XpUpdate.lua:87-105 onWeaponHitXp. If vanilla starts giving XP for Improvised, both would grant (double)
 assume	vanilla amount = damage * 0.9, capped at 3, only when hitCount > 0 and not ranged	XpUpdate.lua:57-60, :87. Copied in M.xpFor
-assume	improvised-only melee weapons in 42.22.2: Pen, BluePen, GreenPen, RedPen, PenFancy, PenMultiColor, PenSpiffo, Pencil, PencilSpiffo, CompassGeometry (Stab) ; Stone2, FlintNodule (Swinging)	scripts/generated/items/weapon.txt. Rule is by category, not by name, so new items follow automatically
+assume	improvised-only melee weapons in 42.22.2 (42.23.0 adds GridlePan, Morningstar_Scrap_Short; see next line): Pen, BluePen, GreenPen, RedPen, PenFancy, PenMultiColor, PenSpiffo, Pencil, PencilSpiffo, CompassGeometry (Stab) ; Stone2, FlintNodule (Swinging)	scripts/generated/items/weapon.txt. Rule is by category, not by name, so new items follow automatically
+assume	no-category Swinging weapons in 42.23.0: GridlePan (was improvised;smallblunt), Morningstar_Scrap_Short (was smallblunt); their Categories line was removed in 42.23.0, so vanilla gives them no SmallBlunt XP and this mod grants it by SubCategory (no double)	scripts/generated/items/weapon.txt (42.22.2 :2759 vs 42.23.0). May be a vanilla mistake; re-check on the next patch
