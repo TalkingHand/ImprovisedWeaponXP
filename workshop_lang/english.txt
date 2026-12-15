@@ -5,7 +5,7 @@ In Build 42, melee weapons whose only category is [b]Improvised[/b] (pens, penci
 [h2]Features[/h2]
 [list]
 [*][b]Stabbing weapons → Short Blade:[/b] all pens and pencils, Geometry Compass
-[*][b]Swinging weapons → Short Blunt:[/b] Stone, Flint Nodule
+[*][b]Swinging weapons → Short Blunt:[/b] Stone, Flint Nodule, and since 42.23.0 also Griddle Pan and Scrap Metal Morningstar - Short (vanilla 42.23.0 removed their categories, maybe by mistake)
 [*][b]Same amount as vanilla:[/b] damage × 0.9 per hit, at most 3, before the XP multiplier, the same as a weapon with a skill category
 [*][b]No double XP:[/b] weapons that already train a skill are not touched
 [*][b]Modded weapons:[/b] the rule goes by category, not by item name, so modded melee weapons without a skill category follow it too (stab → Short Blade, spear → Spear, swing → Short Blunt)
